@@ -1,0 +1,1707 @@
+{
+  "objectId": "h7f4b085e8f158ee1_1_618",
+  "pageElements": [
+    {
+      "objectId": "h7f4b085e8f158ee1_1_619",
+      "size": {
+        "width": {
+          "magnitude": 51200,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 51200,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 16.5303,
+        "scaleY": 16.5303,
+        "translateX": 8151648.29,
+        "translateY": 68741.5775,
+        "unit": "EMU"
+      },
+      "title": "Code & Robo Champs - Logo HD.png",
+      "image": {
+        "imageProperties": {
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "themeColor": "DARK2"
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 6375,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_620",
+      "size": {
+        "width": {
+          "magnitude": 51200,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 28700,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 14.1369,
+        "scaleY": 14.1371,
+        "translateX": 285975.805,
+        "translateY": 289051.0775,
+        "unit": "EMU"
+      },
+      "image": {
+        "imageProperties": {
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "themeColor": "DARK2"
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 6375,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_621",
+      "size": {
+        "width": {
+          "magnitude": 43000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 43000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 37.8948,
+        "scaleY": 37.8951,
+        "translateX": -408061.83999999997,
+        "translateY": 4160760.3125,
+        "unit": "EMU"
+      },
+      "image": {
+        "imageProperties": {
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "themeColor": "DARK2"
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_622",
+      "size": {
+        "width": {
+          "magnitude": 17575,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 17425,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": -0.0002,
+        "shearX": 141.2423,
+        "shearY": -141.243,
+        "translateX": 7212080.415,
+        "translateY": 5601486.5525,
+        "unit": "EMU"
+      },
+      "title": "KV Robo Champs-05.png",
+      "image": {
+        "imageProperties": {
+          "transparency": 0.5,
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "themeColor": "DARK2"
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_623",
+      "size": {
+        "width": {
+          "magnitude": 250,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 250,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 3207.9058,
+        "scaleY": 3061.0144,
+        "shearX": -5079.9958,
+        "shearY": 5323.6863,
+        "translateX": 9385799.9975,
+        "translateY": 2857550.1225,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "FLOW_CHART_PREPARATION",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9607843,
+                  "green": 0.4,
+                  "blue": 0.20784314
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "MIDDLE",
+          "autofit": {
+            "autofitType": "NONE",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_624",
+      "size": {
+        "width": {
+          "magnitude": 16750,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 16625,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": -148.9664,
+        "scaleY": -72.9757,
+        "shearX": -13.8534,
+        "shearY": 28.2778,
+        "translateX": 9937578.7875,
+        "translateY": 5392542.6975,
+        "unit": "EMU"
+      },
+      "title": "KV Robo Champs-10.png",
+      "image": {
+        "imageProperties": {
+          "cropProperties": {
+            "leftOffset": 0,
+            "topOffset": 0.23486187,
+            "bottomOffset": 0.27523023
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "themeColor": "DARK2"
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_625",
+      "size": {
+        "width": {
+          "magnitude": 4300,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 4300,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 50.3488,
+        "scaleY": 50.3488,
+        "translateX": 7991526.8625,
+        "translateY": 4179325,
+        "unit": "EMU"
+      },
+      "title": "KV Robo Champs-09.png",
+      "image": {
+        "imageProperties": {
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "themeColor": "DARK2"
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_653",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 2.6965,
+        "scaleY": 1.2912,
+        "translateX": 523200,
+        "translateY": 958925,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "ROUND_RECTANGLE",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.2,
+                    "green": 0.67058825,
+                    "blue": 0.40784314
+                  }
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 38100,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "MIDDLE",
+          "autofit": {
+            "autofitType": "NONE",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_654",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 1.3974,
+        "scaleY": 0.1642,
+        "translateX": 4253725.3225,
+        "translateY": 1066625,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "TEXT_BOX",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 11,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "START",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 11,
+              "textRun": {
+                "content": "Judul Teks\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {
+                        "red": 0.2,
+                        "green": 0.67058825,
+                        "blue": 0.40784314
+                      }
+                    }
+                  },
+                  "bold": true,
+                  "italic": false,
+                  "fontFamily": "Poppins",
+                  "fontSize": {
+                    "magnitude": 20,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Poppins",
+                    "weight": 700
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "propertyState": "NOT_RENDERED",
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "TOP",
+          "autofit": {
+            "autofitType": "SHAPE_AUTOFIT",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_655",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 1.3974,
+        "scaleY": 0.4371,
+        "translateX": 4253725,
+        "translateY": 1559225,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "TEXT_BOX",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 89,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "START",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 89,
+              "textRun": {
+                "content": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. \n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {
+                        "red": 0.2,
+                        "green": 0.67058825,
+                        "blue": 0.40784314
+                      }
+                    }
+                  },
+                  "bold": false,
+                  "italic": false,
+                  "fontFamily": "Poppins",
+                  "fontSize": {
+                    "magnitude": 14,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Poppins",
+                    "weight": 400
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "propertyState": "NOT_RENDERED",
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "TOP",
+          "autofit": {
+            "autofitType": "TEXT_AUTOFIT",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_656",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 2.0624,
+        "scaleY": 0.2411,
+        "translateX": 1478400,
+        "translateY": 68775,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "TEXT_BOX",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 12,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "CENTER",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 12,
+              "textRun": {
+                "content": "Judul Slide\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {
+                        "red": 0.2,
+                        "green": 0.67058825,
+                        "blue": 0.40784314
+                      }
+                    }
+                  },
+                  "bold": true,
+                  "italic": false,
+                  "fontFamily": "Poppins",
+                  "fontSize": {
+                    "magnitude": 35,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Poppins",
+                    "weight": 700
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "propertyState": "NOT_RENDERED",
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "TOP",
+          "autofit": {
+            "autofitType": "SHAPE_AUTOFIT",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_657",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 1.3974,
+        "scaleY": 0.1642,
+        "translateX": 4253725.3225,
+        "translateY": 2956600,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "TEXT_BOX",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 11,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "START",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 11,
+              "textRun": {
+                "content": "Judul Teks\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {
+                        "red": 0.2,
+                        "green": 0.67058825,
+                        "blue": 0.40784314
+                      }
+                    }
+                  },
+                  "bold": true,
+                  "italic": false,
+                  "fontFamily": "Poppins",
+                  "fontSize": {
+                    "magnitude": 20,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Poppins",
+                    "weight": 700
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "propertyState": "NOT_RENDERED",
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "TOP",
+          "autofit": {
+            "autofitType": "SHAPE_AUTOFIT",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_658",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 1.3974,
+        "scaleY": 0.4238,
+        "translateX": 4253725,
+        "translateY": 3449201.0649999995,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "TEXT_BOX",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 89,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "START",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 89,
+              "textRun": {
+                "content": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. \n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {
+                        "red": 0.2,
+                        "green": 0.67058825,
+                        "blue": 0.40784314
+                      }
+                    }
+                  },
+                  "bold": false,
+                  "italic": false,
+                  "fontFamily": "Poppins",
+                  "fontSize": {
+                    "magnitude": 14,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Poppins",
+                    "weight": 400
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "propertyState": "NOT_RENDERED",
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "TOP",
+          "autofit": {
+            "autofitType": "TEXT_AUTOFIT",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_659",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 1.1697,
+        "scaleY": 0.597,
+        "translateX": 631225,
+        "translateY": 1079375,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "ROUND_RECTANGLE",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 6,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "CENTER",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 6,
+              "textRun": {
+                "content": "image\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "themeColor": "DARK1"
+                    }
+                  },
+                  "bold": false,
+                  "italic": false,
+                  "fontFamily": "Arial",
+                  "fontSize": {
+                    "magnitude": 14,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Arial",
+                    "weight": 400
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 6,
+              "endIndex": 7,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "CENTER",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "startIndex": 6,
+              "endIndex": 7,
+              "textRun": {
+                "content": "\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {}
+                    }
+                  },
+                  "bold": false,
+                  "italic": false,
+                  "fontFamily": "Arial",
+                  "fontSize": {
+                    "magnitude": 14,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Arial",
+                    "weight": 400
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "themeColor": "LIGHT2"
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "MIDDLE",
+          "autofit": {
+            "autofitType": "NONE",
+            "fontScale": 1
+          }
+        }
+      }
+    },
+    {
+      "objectId": "h7f4b085e8f158ee1_1_660",
+      "size": {
+        "width": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        },
+        "height": {
+          "magnitude": 3000000,
+          "unit": "EMU"
+        }
+      },
+      "transform": {
+        "scaleX": 1.1697,
+        "scaleY": 0.597,
+        "translateX": 631225,
+        "translateY": 2929575,
+        "unit": "EMU"
+      },
+      "shape": {
+        "shapeType": "ROUND_RECTANGLE",
+        "text": {
+          "textElements": [
+            {
+              "endIndex": 6,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "CENTER",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "endIndex": 6,
+              "textRun": {
+                "content": "image\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "themeColor": "DARK1"
+                    }
+                  },
+                  "bold": false,
+                  "italic": false,
+                  "fontFamily": "Arial",
+                  "fontSize": {
+                    "magnitude": 14,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Arial",
+                    "weight": 400
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 6,
+              "endIndex": 7,
+              "paragraphMarker": {
+                "style": {
+                  "lineSpacing": 100,
+                  "alignment": "CENTER",
+                  "indentStart": {
+                    "unit": "PT"
+                  },
+                  "indentEnd": {
+                    "unit": "PT"
+                  },
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "unit": "PT"
+                  },
+                  "indentFirstLine": {
+                    "unit": "PT"
+                  },
+                  "direction": "LEFT_TO_RIGHT",
+                  "spacingMode": "COLLAPSE_LISTS"
+                }
+              }
+            },
+            {
+              "startIndex": 6,
+              "endIndex": 7,
+              "textRun": {
+                "content": "\n",
+                "style": {
+                  "backgroundColor": {},
+                  "foregroundColor": {
+                    "opaqueColor": {
+                      "rgbColor": {}
+                    }
+                  },
+                  "bold": false,
+                  "italic": false,
+                  "fontFamily": "Arial",
+                  "fontSize": {
+                    "magnitude": 14,
+                    "unit": "PT"
+                  },
+                  "baselineOffset": "NONE",
+                  "smallCaps": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "weightedFontFamily": {
+                    "fontFamily": "Arial",
+                    "weight": 400
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "themeColor": "LIGHT2"
+              },
+              "alpha": 1
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {}
+                },
+                "alpha": 1
+              }
+            },
+            "weight": {
+              "magnitude": 9525,
+              "unit": "EMU"
+            },
+            "dashStyle": "SOLID",
+            "propertyState": "NOT_RENDERED"
+          },
+          "shadow": {
+            "type": "OUTER",
+            "transform": {
+              "scaleX": 1,
+              "scaleY": 1,
+              "unit": "EMU"
+            },
+            "alignment": "BOTTOM_LEFT",
+            "blurRadius": {
+              "unit": "EMU"
+            },
+            "color": {
+              "rgbColor": {}
+            },
+            "alpha": 1,
+            "rotateWithShape": false,
+            "propertyState": "NOT_RENDERED"
+          },
+          "contentAlignment": "MIDDLE",
+          "autofit": {
+            "autofitType": "NONE",
+            "fontScale": 1
+          }
+        }
+      }
+    }
+  ],
+  "slideProperties": {
+    "layoutObjectId": "p2",
+    "masterObjectId": "simple-light-2",
+    "notesPage": {
+      "objectId": "h7f4b085e8f158ee1_1_618:notes",
+      "pageType": "NOTES",
+      "pageElements": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_626",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 2.032,
+            "scaleY": 1.143,
+            "translateX": 381300,
+            "translateY": 685800,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeProperties": {
+              "outline": {
+                "propertyState": "INHERIT"
+              }
+            },
+            "placeholder": {
+              "type": "SLIDE_IMAGE",
+              "parentObjectId": "n:slide"
+            }
+          }
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_627",
+          "size": {
+            "width": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            },
+            "height": {
+              "magnitude": 3000000,
+              "unit": "EMU"
+            }
+          },
+          "transform": {
+            "scaleX": 1.8288,
+            "scaleY": 1.3716,
+            "translateX": 685800,
+            "translateY": 4343400,
+            "unit": "EMU"
+          },
+          "shape": {
+            "shapeType": "TEXT_BOX",
+            "shapeProperties": {
+              "shapeBackgroundFill": {
+                "propertyState": "INHERIT"
+              },
+              "outline": {
+                "propertyState": "INHERIT"
+              },
+              "shadow": {
+                "propertyState": "INHERIT"
+              },
+              "autofit": {
+                "fontScale": 1
+              }
+            },
+            "placeholder": {
+              "type": "BODY",
+              "index": 1,
+              "parentObjectId": "n:text"
+            }
+          }
+        }
+      ],
+      "pageProperties": {
+        "pageBackgroundFill": {
+          "propertyState": "INHERIT"
+        }
+      },
+      "notesProperties": {
+        "speakerNotesObjectId": "h7f4b085e8f158ee1_1_627"
+      }
+    }
+  },
+  "pageProperties": {
+    "pageBackgroundFill": {
+      "stretchedPictureFill": {
+        "size": {
+          "width": {
+            "magnitude": 51200,
+            "unit": "EMU"
+          },
+          "height": {
+            "magnitude": 28800,
+            "unit": "EMU"
+          }
+        }
+      }
+    }
+  },
+  "commentsViewMode": "COMMENTS_VIEW_MODE_OMITTED"
+}

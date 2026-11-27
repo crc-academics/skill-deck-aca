@@ -1,0 +1,4 @@
+interface:
+  display_name: "CRC Google Slides Native"
+  short_description: "Duplikat template CRC menjadi Google Slides editable"
+  default_prompt: "Gunakan $crc-native-google-slides; klarifikasi detail yang belum jelas, buat deck dari template native, lalu jalankan pemeriksa isi dan tinjau semua halaman sebelum memberikan link hasil."

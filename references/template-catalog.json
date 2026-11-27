@@ -1,0 +1,3869 @@
+{
+  "masterPresentationId": "1FnQF3C46etGbUb-cV6eZ8hOod-HwTsdD5hH2haP-g4A",
+  "snapshotDate": "2026-11-01",
+  "geometryAuthority": "fresh-native-readback-only",
+  "notes": [
+    "Selection index from a rounded historical snapshot, not a mutation source.",
+    "Role labels combine user rules and structural inference; inspect chosen native slides.",
+    "Do not use raw SVG glyphs or historical HTML for editable narrative text.",
+    "Colors must be read from the chosen native exemplar; historical hex values vary."
+  ],
+  "selectionPolicy": {
+    "cover": {
+      "compact": [
+        1
+      ],
+      "titleSubtitle": [
+        2
+      ]
+    },
+    "divider": [
+      53,
+      54
+    ],
+    "longTextOneImage": [
+      9,
+      19,
+      24,
+      26,
+      35,
+      40,
+      45,
+      50
+    ],
+    "shortTextTwoImages": [
+      10,
+      20,
+      25,
+      27,
+      36,
+      41,
+      46,
+      51
+    ],
+    "textOrLightMedia": [
+      5,
+      8,
+      15,
+      16,
+      21,
+      34,
+      39,
+      44,
+      49
+    ],
+    "splitPanel": [
+      11,
+      12,
+      28,
+      29,
+      30,
+      31
+    ],
+    "defaultSubtopic": [
+      30
+    ],
+    "agendaWhenRequested": [
+      56
+    ],
+    "excludedByDefault": [
+      3,
+      52,
+      55,
+      57
+    ],
+    "reviewRequired": [
+      3,
+      52,
+      55,
+      57
+    ]
+  },
+  "themeFamilies": {
+    "native-core": {
+      "slideRanges": [
+        [
+          1,
+          15
+        ]
+      ]
+    },
+    "blue": {
+      "slideRanges": [
+        [
+          16,
+          31
+        ]
+      ]
+    },
+    "green": {
+      "slideRanges": [
+        [
+          32,
+          36
+        ]
+      ]
+    },
+    "orange": {
+      "slideRanges": [
+        [
+          37,
+          41
+        ]
+      ]
+    },
+    "pink": {
+      "slideRanges": [
+        [
+          42,
+          46
+        ]
+      ]
+    },
+    "purple": {
+      "slideRanges": [
+        [
+          47,
+          51
+        ]
+      ]
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "slideId": "p",
+      "role": "cover",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h21ac63591d5881b7_2_183",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Kickoff Code & Robo Champs",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            49.5,
+            127.8
+          ],
+          "sizePtSnapshot": [
+            325.9,
+            99.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h13403d361a546e6e_0_3",
+        "h13403d361a546e6e_0_10",
+        "h13403d361a546e6e_0_9",
+        "h13403d361a546e6e_0_8",
+        "h13403d361a546e6e_0_12",
+        "h13403d361a546e6e_0_7",
+        "h13403d361a546e6e_0_6",
+        "h13403d361a546e6e_0_4",
+        "h13403d361a546e6e_0_61",
+        "h13403d361a546e6e_0_5"
+      ]
+    },
+    {
+      "index": 2,
+      "slideId": "h7f4b085e8f158ee1_1_35",
+      "role": "title",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_51",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Title",
+          "fontSnapshot": "Poppins-34pt",
+          "positionPtSnapshot": [
+            24.5,
+            101.0
+          ],
+          "sizePtSnapshot": [
+            339.5,
+            119.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_52",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "subtitle",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            24.5,
+            223.2
+          ],
+          "sizePtSnapshot": [
+            339.5,
+            62.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_36",
+        "h7f4b085e8f158ee1_1_37",
+        "h7f4b085e8f158ee1_1_38",
+        "h7f4b085e8f158ee1_1_40",
+        "h7f4b085e8f158ee1_1_41",
+        "h7f4b085e8f158ee1_1_42",
+        "h7f4b085e8f158ee1_1_44",
+        "h7f4b085e8f158ee1_1_45",
+        "h7f4b085e8f158ee1_1_46",
+        "h7f4b085e8f158ee1_1_47"
+      ]
+    },
+    {
+      "index": 3,
+      "slideId": "h7183d894072e0807_8_5",
+      "role": "visual-review-required",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7183d894072e0807_8_18",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "PRE-TEST",
+          "fontSnapshot": "Poppins-52pt",
+          "positionPtSnapshot": [
+            149.8,
+            173.5
+          ],
+          "sizePtSnapshot": [
+            420.3,
+            57.9
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7183d894072e0807_8_15"
+      ]
+    },
+    {
+      "index": 4,
+      "slideId": "h5f7d4888eceb8a93_2_301",
+      "role": "title",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h5f7d4888eceb8a93_2_315",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul\nPresentasi",
+          "fontSnapshot": "Poppins-40pt",
+          "positionPtSnapshot": [
+            34.1,
+            127.9
+          ],
+          "sizePtSnapshot": [
+            325.9,
+            111.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_302",
+        "h5f7d4888eceb8a93_2_303",
+        "h5f7d4888eceb8a93_2_304",
+        "h5f7d4888eceb8a93_2_305",
+        "h5f7d4888eceb8a93_2_306",
+        "h5f7d4888eceb8a93_2_308",
+        "h5f7d4888eceb8a93_2_309",
+        "h5f7d4888eceb8a93_2_310",
+        "h5f7d4888eceb8a93_2_312",
+        "h5f7d4888eceb8a93_2_313",
+        "h5f7d4888eceb8a93_2_314",
+        "h5f7d4888eceb8a93_2_316",
+        "h5f7d4888eceb8a93_2_317",
+        "h5f7d4888eceb8a93_2_318"
+      ]
+    },
+    {
+      "index": 5,
+      "slideId": "h5f7d4888eceb8a93_2_321",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h5f7d4888eceb8a93_2_323",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h5f7d4888eceb8a93_2_325",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h5f7d4888eceb8a93_2_327",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_66",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_67",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_322",
+        "h5f7d4888eceb8a93_2_324",
+        "h5f7d4888eceb8a93_2_329",
+        "h5f7d4888eceb8a93_2_331",
+        "h5f7d4888eceb8a93_2_332"
+      ]
+    },
+    {
+      "index": 6,
+      "slideId": "h7f4b085e8f158ee1_1_129",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_131",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_134",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_139",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_130",
+        "h7f4b085e8f158ee1_1_132",
+        "h7f4b085e8f158ee1_1_135",
+        "h7f4b085e8f158ee1_1_137",
+        "h7f4b085e8f158ee1_1_138"
+      ]
+    },
+    {
+      "index": 7,
+      "slideId": "h7f4b085e8f158ee1_1_143",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_145",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_152",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_144",
+        "h7f4b085e8f158ee1_1_146",
+        "h7f4b085e8f158ee1_1_148",
+        "h7f4b085e8f158ee1_1_150",
+        "h7f4b085e8f158ee1_1_151"
+      ]
+    },
+    {
+      "index": 8,
+      "slideId": "h5f7d4888eceb8a93_2_349",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_68",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_69",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_70",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_71",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_72",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_350",
+        "h5f7d4888eceb8a93_2_351",
+        "h5f7d4888eceb8a93_2_353",
+        "h5f7d4888eceb8a93_2_359",
+        "h5f7d4888eceb8a93_2_360"
+      ]
+    },
+    {
+      "index": 9,
+      "slideId": "h7f4b085e8f158ee1_1_74",
+      "role": "one-image",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_83",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_84",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_85",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_108",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_75",
+        "h7f4b085e8f158ee1_1_80",
+        "h7f4b085e8f158ee1_1_81",
+        "h7f4b085e8f158ee1_1_77",
+        "h7f4b085e8f158ee1_1_78"
+      ]
+    },
+    {
+      "index": 10,
+      "slideId": "h7f4b085e8f158ee1_1_88",
+      "role": "two-images",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_97",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_98",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            103.3
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_99",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_103",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_104",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_105",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_106",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_95",
+        "h7f4b085e8f158ee1_1_89",
+        "h7f4b085e8f158ee1_1_94",
+        "h7f4b085e8f158ee1_1_91",
+        "h7f4b085e8f158ee1_1_92"
+      ]
+    },
+    {
+      "index": 11,
+      "slideId": "h5f7d4888eceb8a93_2_363",
+      "role": "split-panel",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_109",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            27.8,
+            72.1
+          ],
+          "sizePtSnapshot": [
+            297.1,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_113",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            72.1
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            304.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_111",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            26.7,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_112",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            26.7,
+            197.2
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            178.8
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_364",
+        "h5f7d4888eceb8a93_2_365",
+        "h5f7d4888eceb8a93_2_366",
+        "h5f7d4888eceb8a93_2_368",
+        "h5f7d4888eceb8a93_2_374",
+        "h5f7d4888eceb8a93_2_375"
+      ]
+    },
+    {
+      "index": 12,
+      "slideId": "h7f4b085e8f158ee1_1_114",
+      "role": "split-panel",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_122",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            27.4,
+            151.3
+          ],
+          "sizePtSnapshot": [
+            297.1,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_126",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            300.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_124",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            26.4,
+            214.9
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_115",
+        "h7f4b085e8f158ee1_1_116",
+        "h7f4b085e8f158ee1_1_117",
+        "h7f4b085e8f158ee1_1_118",
+        "h7f4b085e8f158ee1_1_120",
+        "h7f4b085e8f158ee1_1_121"
+      ]
+    },
+    {
+      "index": 13,
+      "slideId": "h7f4b085e8f158ee1_1_298",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_345",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_346",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_347",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_299",
+        "h7f4b085e8f158ee1_1_301",
+        "h7f4b085e8f158ee1_1_306",
+        "h7f4b085e8f158ee1_1_308",
+        "h7f4b085e8f158ee1_1_309"
+      ]
+    },
+    {
+      "index": 14,
+      "slideId": "h7f4b085e8f158ee1_1_350",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_362",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_363",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_351",
+        "h7f4b085e8f158ee1_1_352",
+        "h7f4b085e8f158ee1_1_353",
+        "h7f4b085e8f158ee1_1_355",
+        "h7f4b085e8f158ee1_1_356"
+      ]
+    },
+    {
+      "index": 15,
+      "slideId": "h7f4b085e8f158ee1_1_312",
+      "role": "text-content",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_364",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_365",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_366",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_367",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_368",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_313",
+        "h7f4b085e8f158ee1_1_315",
+        "h7f4b085e8f158ee1_1_320",
+        "h7f4b085e8f158ee1_1_322",
+        "h7f4b085e8f158ee1_1_323"
+      ]
+    },
+    {
+      "index": 16,
+      "slideId": "h7f4b085e8f158ee1_1_263",
+      "role": "text-content",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_369",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_370",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_371",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_372",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_373",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_264",
+        "h7f4b085e8f158ee1_1_266",
+        "h7f4b085e8f158ee1_1_271",
+        "h7f4b085e8f158ee1_1_273",
+        "h7f4b085e8f158ee1_1_274"
+      ]
+    },
+    {
+      "index": 17,
+      "slideId": "h7f4b085e8f158ee1_1_374",
+      "role": "text-content",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_406",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_407",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_408",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_375",
+        "h7f4b085e8f158ee1_1_376",
+        "h7f4b085e8f158ee1_1_377",
+        "h7f4b085e8f158ee1_1_379",
+        "h7f4b085e8f158ee1_1_380"
+      ]
+    },
+    {
+      "index": 18,
+      "slideId": "h7f4b085e8f158ee1_1_388",
+      "role": "text-content",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_414",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_415",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_389",
+        "h7f4b085e8f158ee1_1_390",
+        "h7f4b085e8f158ee1_1_391",
+        "h7f4b085e8f158ee1_1_393",
+        "h7f4b085e8f158ee1_1_394"
+      ]
+    },
+    {
+      "index": 19,
+      "slideId": "h7f4b085e8f158ee1_1_522",
+      "role": "one-image",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_534",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_535",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_536",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_537",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_523",
+        "h7f4b085e8f158ee1_1_524",
+        "h7f4b085e8f158ee1_1_525",
+        "h7f4b085e8f158ee1_1_527",
+        "h7f4b085e8f158ee1_1_528"
+      ]
+    },
+    {
+      "index": 20,
+      "slideId": "h7f4b085e8f158ee1_1_503",
+      "role": "two-images",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_515",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_516",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            102.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_517",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_518",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_519",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            102.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_520",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_521",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_504",
+        "h7f4b085e8f158ee1_1_505",
+        "h7f4b085e8f158ee1_1_506",
+        "h7f4b085e8f158ee1_1_508",
+        "h7f4b085e8f158ee1_1_509"
+      ]
+    },
+    {
+      "index": 21,
+      "slideId": "h5f7d4888eceb8a93_2_420",
+      "role": "text-content",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_485",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_486",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_487",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_488",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_489",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_421",
+        "h5f7d4888eceb8a93_2_423",
+        "h5f7d4888eceb8a93_2_428",
+        "h5f7d4888eceb8a93_2_429",
+        "h5f7d4888eceb8a93_2_431"
+      ]
+    },
+    {
+      "index": 22,
+      "slideId": "h7f4b085e8f158ee1_1_458",
+      "role": "text-content",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_490",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_491",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_492",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_459",
+        "h7f4b085e8f158ee1_1_460",
+        "h7f4b085e8f158ee1_1_461",
+        "h7f4b085e8f158ee1_1_462",
+        "h7f4b085e8f158ee1_1_464"
+      ]
+    },
+    {
+      "index": 23,
+      "slideId": "h7f4b085e8f158ee1_1_467",
+      "role": "text-content",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_493",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_494",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_468",
+        "h7f4b085e8f158ee1_1_469",
+        "h7f4b085e8f158ee1_1_470",
+        "h7f4b085e8f158ee1_1_471",
+        "h7f4b085e8f158ee1_1_473"
+      ]
+    },
+    {
+      "index": 24,
+      "slideId": "h7f4b085e8f158ee1_1_476",
+      "role": "one-image",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_556",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_557",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_558",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_559",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_477",
+        "h7f4b085e8f158ee1_1_478",
+        "h7f4b085e8f158ee1_1_479",
+        "h7f4b085e8f158ee1_1_480",
+        "h7f4b085e8f158ee1_1_482"
+      ]
+    },
+    {
+      "index": 25,
+      "slideId": "h7f4b085e8f158ee1_1_538",
+      "role": "two-images",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_546",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_547",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            103.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_548",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_549",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_550",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_551",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_552",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_539",
+        "h7f4b085e8f158ee1_1_540",
+        "h7f4b085e8f158ee1_1_541",
+        "h7f4b085e8f158ee1_1_542",
+        "h7f4b085e8f158ee1_1_544"
+      ]
+    },
+    {
+      "index": 26,
+      "slideId": "h5f7d4888eceb8a93_2_471",
+      "role": "one-image",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_563",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_564",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_565",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_566",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_538",
+        "h5f7d4888eceb8a93_2_472",
+        "h5f7d4888eceb8a93_2_476",
+        "h5f7d4888eceb8a93_2_478",
+        "h5f7d4888eceb8a93_2_479"
+      ]
+    },
+    {
+      "index": 27,
+      "slideId": "h7f4b085e8f158ee1_1_567",
+      "role": "two-images",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_578",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_582",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_583",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            103.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_584",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_585",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_586",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_587",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_568",
+        "h7f4b085e8f158ee1_1_569",
+        "h7f4b085e8f158ee1_1_570",
+        "h7f4b085e8f158ee1_1_572",
+        "h7f4b085e8f158ee1_1_573"
+      ]
+    },
+    {
+      "index": 28,
+      "slideId": "h5f7d4888eceb8a93_2_487",
+      "role": "split-panel",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_256",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            27.8,
+            72.1
+          ],
+          "sizePtSnapshot": [
+            297.1,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_257",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            392.3,
+            72.1
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            304.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_258",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            26.7,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_259",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            26.7,
+            197.2
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            178.8
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_488",
+        "h5f7d4888eceb8a93_2_489",
+        "h5f7d4888eceb8a93_2_490",
+        "h5f7d4888eceb8a93_2_492",
+        "h5f7d4888eceb8a93_2_498",
+        "h5f7d4888eceb8a93_2_499"
+      ]
+    },
+    {
+      "index": 29,
+      "slideId": "h7f4b085e8f158ee1_1_241",
+      "role": "split-panel",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_260",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            27.4,
+            151.3
+          ],
+          "sizePtSnapshot": [
+            297.1,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_261",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            300.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_262",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            26.4,
+            214.9
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_242",
+        "h7f4b085e8f158ee1_1_243",
+        "h7f4b085e8f158ee1_1_244",
+        "h7f4b085e8f158ee1_1_246",
+        "h7f4b085e8f158ee1_1_252",
+        "h7f4b085e8f158ee1_1_253"
+      ]
+    },
+    {
+      "index": 30,
+      "slideId": "h5f7d4888eceb8a93_2_434",
+      "role": "split-panel",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_291",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            27.8,
+            72.1
+          ],
+          "sizePtSnapshot": [
+            297.1,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_292",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            392.3,
+            72.1
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            304.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_293",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            26.7,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_294",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            26.7,
+            197.2
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            178.8
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_435",
+        "h5f7d4888eceb8a93_2_436",
+        "h5f7d4888eceb8a93_2_437",
+        "h5f7d4888eceb8a93_2_439",
+        "h5f7d4888eceb8a93_2_445",
+        "h5f7d4888eceb8a93_2_446",
+        "h7f4b085e8f158ee1_1_561"
+      ]
+    },
+    {
+      "index": 31,
+      "slideId": "h7f4b085e8f158ee1_1_281",
+      "role": "split-panel",
+      "theme": "blue",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_295",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            27.4,
+            151.3
+          ],
+          "sizePtSnapshot": [
+            297.1,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_296",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            300.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_297",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            26.4,
+            214.9
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_282",
+        "h7f4b085e8f158ee1_1_283",
+        "h7f4b085e8f158ee1_1_284",
+        "h7f4b085e8f158ee1_1_285",
+        "h7f4b085e8f158ee1_1_287",
+        "h7f4b085e8f158ee1_1_288"
+      ]
+    },
+    {
+      "index": 32,
+      "slideId": "h7d8f847b7fbce713_7_76",
+      "role": "text-content",
+      "theme": "green",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_638",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_639",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_640",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7d8f847b7fbce713_7_77",
+        "h7d8f847b7fbce713_7_79",
+        "h7d8f847b7fbce713_7_84",
+        "h7d8f847b7fbce713_7_133",
+        "h7d8f847b7fbce713_7_135",
+        "h7d8f847b7fbce713_7_136"
+      ]
+    },
+    {
+      "index": 33,
+      "slideId": "h7f4b085e8f158ee1_1_588",
+      "role": "text-content",
+      "theme": "green",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_641",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_642",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_589",
+        "h7f4b085e8f158ee1_1_590",
+        "h7f4b085e8f158ee1_1_591",
+        "h7f4b085e8f158ee1_1_592",
+        "h7f4b085e8f158ee1_1_594",
+        "h7f4b085e8f158ee1_1_595"
+      ]
+    },
+    {
+      "index": 34,
+      "slideId": "h7f4b085e8f158ee1_1_598",
+      "role": "text-content",
+      "theme": "green",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_643",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_644",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_645",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_646",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_647",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_599",
+        "h7f4b085e8f158ee1_1_600",
+        "h7f4b085e8f158ee1_1_601",
+        "h7f4b085e8f158ee1_1_602",
+        "h7f4b085e8f158ee1_1_604",
+        "h7f4b085e8f158ee1_1_605"
+      ]
+    },
+    {
+      "index": 35,
+      "slideId": "h7f4b085e8f158ee1_1_608",
+      "role": "one-image",
+      "theme": "green",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_649",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            266.0,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_650",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_651",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_652",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_609",
+        "h7f4b085e8f158ee1_1_610",
+        "h7f4b085e8f158ee1_1_611",
+        "h7f4b085e8f158ee1_1_612",
+        "h7f4b085e8f158ee1_1_614",
+        "h7f4b085e8f158ee1_1_615"
+      ]
+    },
+    {
+      "index": 36,
+      "slideId": "h7f4b085e8f158ee1_1_618",
+      "role": "two-images",
+      "theme": "green",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_654",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_655",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            103.3
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_656",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_657",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_658",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_659",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_660",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_619",
+        "h7f4b085e8f158ee1_1_620",
+        "h7f4b085e8f158ee1_1_621",
+        "h7f4b085e8f158ee1_1_622",
+        "h7f4b085e8f158ee1_1_624",
+        "h7f4b085e8f158ee1_1_625"
+      ]
+    },
+    {
+      "index": 37,
+      "slideId": "h7d8f847b7fbce713_7_91",
+      "role": "text-content",
+      "theme": "orange",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_697",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_698",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_699",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7d8f847b7fbce713_7_92",
+        "h7d8f847b7fbce713_7_94",
+        "h7d8f847b7fbce713_7_99",
+        "h7d8f847b7fbce713_7_100",
+        "h7d8f847b7fbce713_7_102"
+      ]
+    },
+    {
+      "index": 38,
+      "slideId": "h7f4b085e8f158ee1_1_661",
+      "role": "text-content",
+      "theme": "orange",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_700",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_701",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_662",
+        "h7f4b085e8f158ee1_1_663",
+        "h7f4b085e8f158ee1_1_664",
+        "h7f4b085e8f158ee1_1_665",
+        "h7f4b085e8f158ee1_1_667"
+      ]
+    },
+    {
+      "index": 39,
+      "slideId": "h7f4b085e8f158ee1_1_670",
+      "role": "text-content",
+      "theme": "orange",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_702",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_703",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_704",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_705",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_706",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_671",
+        "h7f4b085e8f158ee1_1_672",
+        "h7f4b085e8f158ee1_1_673",
+        "h7f4b085e8f158ee1_1_674",
+        "h7f4b085e8f158ee1_1_676"
+      ]
+    },
+    {
+      "index": 40,
+      "slideId": "h7f4b085e8f158ee1_1_679",
+      "role": "one-image",
+      "theme": "orange",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_708",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_709",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_710",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_711",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_680",
+        "h7f4b085e8f158ee1_1_681",
+        "h7f4b085e8f158ee1_1_682",
+        "h7f4b085e8f158ee1_1_683",
+        "h7f4b085e8f158ee1_1_685"
+      ]
+    },
+    {
+      "index": 41,
+      "slideId": "h7f4b085e8f158ee1_1_688",
+      "role": "two-images",
+      "theme": "orange",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_713",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_714",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            103.3
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_715",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_716",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_717",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_718",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_719",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_689",
+        "h7f4b085e8f158ee1_1_690",
+        "h7f4b085e8f158ee1_1_691",
+        "h7f4b085e8f158ee1_1_692",
+        "h7f4b085e8f158ee1_1_694"
+      ]
+    },
+    {
+      "index": 42,
+      "slideId": "h7d8f847b7fbce713_7_105",
+      "role": "text-content",
+      "theme": "pink",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_820",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_821",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_822",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7d8f847b7fbce713_7_106",
+        "h7d8f847b7fbce713_7_108",
+        "h7d8f847b7fbce713_7_113",
+        "h7d8f847b7fbce713_7_137",
+        "h7d8f847b7fbce713_7_139",
+        "h7d8f847b7fbce713_7_140"
+      ]
+    },
+    {
+      "index": 43,
+      "slideId": "h7f4b085e8f158ee1_1_780",
+      "role": "text-content",
+      "theme": "pink",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_823",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_824",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_781",
+        "h7f4b085e8f158ee1_1_782",
+        "h7f4b085e8f158ee1_1_783",
+        "h7f4b085e8f158ee1_1_784",
+        "h7f4b085e8f158ee1_1_786",
+        "h7f4b085e8f158ee1_1_787"
+      ]
+    },
+    {
+      "index": 44,
+      "slideId": "h7f4b085e8f158ee1_1_790",
+      "role": "text-content",
+      "theme": "pink",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_825",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_826",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_827",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_828",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_829",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_791",
+        "h7f4b085e8f158ee1_1_792",
+        "h7f4b085e8f158ee1_1_793",
+        "h7f4b085e8f158ee1_1_794",
+        "h7f4b085e8f158ee1_1_796",
+        "h7f4b085e8f158ee1_1_797"
+      ]
+    },
+    {
+      "index": 45,
+      "slideId": "h7f4b085e8f158ee1_1_800",
+      "role": "one-image",
+      "theme": "pink",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_831",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_832",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_833",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_834",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_801",
+        "h7f4b085e8f158ee1_1_802",
+        "h7f4b085e8f158ee1_1_803",
+        "h7f4b085e8f158ee1_1_804",
+        "h7f4b085e8f158ee1_1_806",
+        "h7f4b085e8f158ee1_1_807"
+      ]
+    },
+    {
+      "index": 46,
+      "slideId": "h7f4b085e8f158ee1_1_810",
+      "role": "two-images",
+      "theme": "pink",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_836",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_837",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            102.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_838",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_839",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_840",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_841",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_842",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_811",
+        "h7f4b085e8f158ee1_1_812",
+        "h7f4b085e8f158ee1_1_813",
+        "h7f4b085e8f158ee1_1_814",
+        "h7f4b085e8f158ee1_1_816",
+        "h7f4b085e8f158ee1_1_817"
+      ]
+    },
+    {
+      "index": 47,
+      "slideId": "h7d8f847b7fbce713_7_119",
+      "role": "text-content",
+      "theme": "purple",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_888",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_889",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_890",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7d8f847b7fbce713_7_120",
+        "h7d8f847b7fbce713_7_122",
+        "h7d8f847b7fbce713_7_127",
+        "h7d8f847b7fbce713_7_128",
+        "h7d8f847b7fbce713_7_130"
+      ]
+    },
+    {
+      "index": 48,
+      "slideId": "h7f4b085e8f158ee1_1_843",
+      "role": "text-content",
+      "theme": "purple",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_891",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_892",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            665.2,
+            300.2
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_844",
+        "h7f4b085e8f158ee1_1_845",
+        "h7f4b085e8f158ee1_1_846",
+        "h7f4b085e8f158ee1_1_847",
+        "h7f4b085e8f158ee1_1_849"
+      ]
+    },
+    {
+      "index": 49,
+      "slideId": "h7f4b085e8f158ee1_1_852",
+      "role": "text-content",
+      "theme": "purple",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_893",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_894",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            393.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_895",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Pointer",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            27.4,
+            75.8
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_896",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            27.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_897",
+          "kind": "shape:RECTANGLE",
+          "sampleText": "text",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            393.4,
+            135.6
+          ],
+          "sizePtSnapshot": [
+            299.1,
+            240.4
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_853",
+        "h7f4b085e8f158ee1_1_854",
+        "h7f4b085e8f158ee1_1_855",
+        "h7f4b085e8f158ee1_1_856",
+        "h7f4b085e8f158ee1_1_858"
+      ]
+    },
+    {
+      "index": 50,
+      "slideId": "h7f4b085e8f158ee1_1_861",
+      "role": "one-image",
+      "theme": "purple",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_899",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            88.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_900",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka. Sempurna dan paripurna hanya tipu muslihat yang datang penuh dusta dari kalangan khazanah Penguasa. Sebab kemarau yang panas dan membawa hama selalu bergeser terganti oleh hujan yang maha membawa berkah.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            126.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            244.7
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_901",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_902",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            286.5
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_862",
+        "h7f4b085e8f158ee1_1_863",
+        "h7f4b085e8f158ee1_1_864",
+        "h7f4b085e8f158ee1_1_865",
+        "h7f4b085e8f158ee1_1_867"
+      ]
+    },
+    {
+      "index": 51,
+      "slideId": "h7f4b085e8f158ee1_1_870",
+      "role": "two-images",
+      "theme": "purple",
+      "slots": [
+        {
+          "objectId": "h7f4b085e8f158ee1_1_904",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            84.0
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_905",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            122.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            102.2
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_906",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Slide",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            116.4,
+            5.4
+          ],
+          "sizePtSnapshot": [
+            487.2,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_907",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Judul Teks",
+          "fontSnapshot": "Poppins-20pt",
+          "positionPtSnapshot": [
+            334.9,
+            232.8
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            38.8
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_908",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Sebuah Mentari yang paras eloknya tersohor pun akan melalui waktu yang hampa akan suka.",
+          "fontSnapshot": "Poppins-14pt",
+          "positionPtSnapshot": [
+            334.9,
+            271.6
+          ],
+          "sizePtSnapshot": [
+            330.1,
+            100.1
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_909",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            85.0
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        },
+        {
+          "objectId": "h7f4b085e8f158ee1_1_910",
+          "kind": "shape:ROUND_RECTANGLE",
+          "sampleText": "image",
+          "fontSnapshot": "Arial-14pt",
+          "positionPtSnapshot": [
+            49.7,
+            230.7
+          ],
+          "sizePtSnapshot": [
+            276.3,
+            141.0
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_871",
+        "h7f4b085e8f158ee1_1_872",
+        "h7f4b085e8f158ee1_1_873",
+        "h7f4b085e8f158ee1_1_874",
+        "h7f4b085e8f158ee1_1_876"
+      ]
+    },
+    {
+      "index": 52,
+      "slideId": "h7f4b085e8f158ee1_1_879",
+      "role": "visual-review-required",
+      "theme": "native-core",
+      "slots": [],
+      "sourceMediaIds": [
+        "h7f4b085e8f158ee1_1_880",
+        "h7f4b085e8f158ee1_1_881",
+        "h7f4b085e8f158ee1_1_882",
+        "h7f4b085e8f158ee1_1_883",
+        "h7f4b085e8f158ee1_1_885"
+      ]
+    },
+    {
+      "index": 53,
+      "slideId": "h5f7d4888eceb8a93_2_462",
+      "role": "divider",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h5f7d4888eceb8a93_2_464",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Teks",
+          "fontSnapshot": "Poppins-52pt",
+          "positionPtSnapshot": [
+            149.8,
+            173.5
+          ],
+          "sizePtSnapshot": [
+            420.3,
+            57.9
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_463"
+      ]
+    },
+    {
+      "index": 54,
+      "slideId": "h5f7d4888eceb8a93_2_545",
+      "role": "divider",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h5f7d4888eceb8a93_2_547",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Terima Kasih",
+          "fontSnapshot": "Poppins-52pt",
+          "positionPtSnapshot": [
+            149.8,
+            173.5
+          ],
+          "sizePtSnapshot": [
+            420.3,
+            57.9
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_546",
+        "h5f7d4888eceb8a93_2_549",
+        "h5f7d4888eceb8a93_2_551",
+        "h5f7d4888eceb8a93_2_552"
+      ]
+    },
+    {
+      "index": 55,
+      "slideId": "h5f7d4888eceb8a93_2_519",
+      "role": "visual-review-required",
+      "theme": "native-core",
+      "slots": [],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_532",
+        "h5f7d4888eceb8a93_2_534",
+        "h5f7d4888eceb8a93_2_533"
+      ]
+    },
+    {
+      "index": 56,
+      "slideId": "h13403d361a546e6e_0_65",
+      "role": "agenda",
+      "theme": "native-core",
+      "slots": [
+        {
+          "objectId": "h13403d361a546e6e_0_67",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "OUTLINE - Executive Summary",
+          "fontSnapshot": "Poppins-35pt",
+          "positionPtSnapshot": [
+            18.4,
+            36.4
+          ],
+          "sizePtSnapshot": [
+            593.7,
+            57.0
+          ]
+        },
+        {
+          "objectId": "h13403d361a546e6e_0_68",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Product Knowledge\nAcademics\nPrograms → Trial Class\nTeachers Distribution\nClassroom Setup\nMarketing & GTM\nSosmed & Linkree/s.id\nSales & Harvester\nChathub Setup\nPricing & Promo\nPricing & Promo Early Bird\nBundling",
+          "fontSnapshot": "Poppins-16pt",
+          "positionPtSnapshot": [
+            37.8,
+            107.9
+          ],
+          "sizePtSnapshot": [
+            307.5,
+            247.3
+          ]
+        },
+        {
+          "objectId": "h7183d894072e0807_8_32",
+          "kind": "shape:TEXT_BOX",
+          "sampleText": "Timeline\n24 Okt Grand Launching\nKalendar Akademik\nTarget & Racing (+Bonus)\nCRM & Upsell Current Students\nPitching & Handling Objections\nBranch Operations\nRobotics Tools\nModules & Printables\nRuangan\nCA\nCeklist Kesiapan Cabang",
+          "fontSnapshot": "Poppins-16pt",
+          "positionPtSnapshot": [
+            392.1,
+            107.9
+          ],
+          "sizePtSnapshot": [
+            307.5,
+            247.3
+          ]
+        }
+      ],
+      "sourceMediaIds": [
+        "h13403d361a546e6e_0_66",
+        "h13403d361a546e6e_0_73"
+      ]
+    },
+    {
+      "index": 57,
+      "slideId": "h5f7d4888eceb8a93_2_449",
+      "role": "visual-review-required",
+      "theme": "native-core",
+      "slots": [],
+      "sourceMediaIds": [
+        "h5f7d4888eceb8a93_2_459",
+        "h5f7d4888eceb8a93_2_450",
+        "h5f7d4888eceb8a93_2_452",
+        "h5f7d4888eceb8a93_2_453",
+        "h5f7d4888eceb8a93_2_454",
+        "h5f7d4888eceb8a93_2_456",
+        "h5f7d4888eceb8a93_2_457",
+        "h5f7d4888eceb8a93_2_458",
+        "h146195b50643c15b_0_0",
+        "h146195b50643c15b_0_1"
+      ]
+    }
+  ]
+}
